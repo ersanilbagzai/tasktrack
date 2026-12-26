@@ -11,7 +11,7 @@ public class TaskServiceTest {
     public void addsTask() {
         TaskService service = new TaskService();
         service.add("Buy bread");
-        assertEquals(2, service.list().size());
+        assertEquals(1, service.list().size());
     }
 
     @Test
